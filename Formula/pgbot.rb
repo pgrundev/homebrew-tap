@@ -5,21 +5,21 @@
 class Pgbot < Formula
   desc "In-database observability for PostgreSQL"
   homepage "https://pgbot.dev"
-  version "0.10.0"
+  version "0.11.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/pgrundev/pgbot/releases/download/v0.10.0/pgbot_0.10.0_darwin_amd64.tar.gz"
-      sha256 "411c74ec2cc739aa206a390c7ef3d77b8770df6b61530aff54242be9b6933438"
+      url "https://github.com/pgrundev/pgbot/releases/download/v0.11.0/pgbot_0.11.0_darwin_amd64.tar.gz"
+      sha256 "27667b8d0aa4b75dcd7552c4d924134e00cda9ddc19288a31e6ecc758de127f2"
 
       define_method(:install) do
         bin.install "pgbot"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/pgrundev/pgbot/releases/download/v0.10.0/pgbot_0.10.0_darwin_arm64.tar.gz"
-      sha256 "d5e6bdd6d15c24aedac28a05138ee98adc73f51c9a4de93f58df2daa684c8f49"
+      url "https://github.com/pgrundev/pgbot/releases/download/v0.11.0/pgbot_0.11.0_darwin_arm64.tar.gz"
+      sha256 "b363dcc31b73e11998201f136ba57a9a095e6ae795dbae199d788fcf0adfaceb"
 
       define_method(:install) do
         bin.install "pgbot"
@@ -29,15 +29,15 @@ class Pgbot < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pgrundev/pgbot/releases/download/v0.10.0/pgbot_0.10.0_linux_amd64.tar.gz"
-      sha256 "102dd639639ab7a4c2a933bf612390e21b699962ee33d9c939128657e416ae2e"
+      url "https://github.com/pgrundev/pgbot/releases/download/v0.11.0/pgbot_0.11.0_linux_amd64.tar.gz"
+      sha256 "35b8249f3c7f06c8b04cfcd54a980fd9b4fbdd38a0135582ee5e9ad443380520"
       define_method(:install) do
         bin.install "pgbot"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pgrundev/pgbot/releases/download/v0.10.0/pgbot_0.10.0_linux_arm64.tar.gz"
-      sha256 "442d6e14883dae2d2066eddc74d5176e8a2eb9d22dc4b7f293be64f79db08cce"
+      url "https://github.com/pgrundev/pgbot/releases/download/v0.11.0/pgbot_0.11.0_linux_arm64.tar.gz"
+      sha256 "91b559d2cf325b7d56462783fcdc0bbad94960d291f7a0e67118515621b7484c"
       define_method(:install) do
         bin.install "pgbot"
       end
